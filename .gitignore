@@ -1,0 +1,14 @@
+# Discord Bot Stuff
+.env
+banker.db
+config.py # Usually, keep secrets out of git, but you can change this if you'd like.
+
+# Python stuff
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.vscode/
+.idea/
+*.log
